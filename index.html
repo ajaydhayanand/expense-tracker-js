@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Expense Tracker</h1>
+
+    <!-- Add Expense -->
+    <div class="form">
+      <input type="text" id="expenseName" placeholder="Expense name" />
+      <input type="number" id="expenseAmount" placeholder="Amount" />
+      <button onclick="addExpense()">Add</button>
+    </div>
+
+    <!-- Set Limit -->
+    <div class="limit-section">
+      <input type="number" id="limitInput" placeholder="Set expense limit" />
+      <button onclick="setLimit()">Set Limit</button>
+    </div>
+
+    <!-- Total -->
+    <h3>Total Expense: ₹<span id="total">0</span></h3>
+
+    <!-- Warning -->
+    <p id="warning" class="warning"></p>
+
+    <!-- Expense List -->
+    <ul id="expenseList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
